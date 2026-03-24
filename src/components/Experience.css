@@ -1,0 +1,123 @@
+.experience-section {
+  background-color: var(--surface-hover);
+}
+
+.experience-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  margin-top: 3rem;
+}
+
+@media (min-width: 1024px) {
+  .experience-grid {
+    grid-template-columns: 1.2fr 1fr;
+    gap: 4rem;
+  }
+}
+
+.column-title {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+}
+
+.exp-card {
+  padding: 2rem;
+  height: 100%;
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.exp-header h4 {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.exp-date {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  background: var(--bg-color);
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+
+.exp-company {
+  color: var(--primary-color);
+  font-weight: 500;
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.exp-list {
+  padding-left: 1.5rem;
+  list-style-type: square;
+}
+
+.exp-list li {
+  margin-bottom: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.cert-card {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.cert-card h5 {
+  font-size: 1.05rem;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.cert-meta {
+  font-size: 0.85rem;
+  color: var(--primary-color);
+  font-weight: 600;
+}
+
+.mt-4 {
+  margin-top: 3rem;
+}
+
+.workshop-list {
+  padding-left: 1.5rem;
+  list-style-type: none;
+}
+
+.workshop-list li {
+  position: relative;
+  margin-bottom: 1rem;
+  color: var(--text-secondary);
+}
+
+.workshop-list li::before {
+  content: '→';
+  position: absolute;
+  left: -1.5rem;
+  color: var(--primary-color);
+  font-weight: bold;
+}
+
+.workshop-list li strong {
+  color: var(--text-primary);
+}

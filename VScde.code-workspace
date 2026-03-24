@@ -1,0 +1,10 @@
+{
+	"folders": [
+		{
+			"path": "../VScde"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "protofolio"
+	}
+}
