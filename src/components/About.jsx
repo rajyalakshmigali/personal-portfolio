@@ -1,5 +1,5 @@
 import React from 'react';
-import { GraduationCap, Terminal } from 'lucide-react';
+import { GraduationCap, User } from 'lucide-react';
 import './About.css';
 
 const About = () => {
@@ -32,8 +32,8 @@ const About = () => {
         <div className="about-content">
           <div className="about-text-wrapper card" style={{ marginBottom: '2rem' }}>
             <h3 className="about-subtitle">
-              <Terminal size={24} className="icon-primary" /> 
-              Software Developer
+              <User size={24} className="icon-primary" /> 
+              Profile
             </h3>
             <p>
               I am a dedicated Computer Science and Engineering student specializing in AI & ML. 

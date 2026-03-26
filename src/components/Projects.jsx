@@ -1,5 +1,5 @@
 import React from 'react';
-import { ExternalLink, Github, FolderGit2 } from 'lucide-react';
+import { FolderGit2 } from 'lucide-react';
 import './Projects.css';
 
 const Projects = () => {
@@ -39,16 +39,7 @@ const Projects = () => {
               <div className="project-header">
                 <FolderGit2 className="project-icon" size={40} />
                 <div className="project-links">
-                  {project.title !== "Sign Language to Voice Converter" && (
-                    <>
-                      <a href={project.github} target="_blank" rel="noopener noreferrer" className="project-link" aria-label="Github Repo">
-                        <Github size={20} />
-                      </a>
-                      <a href="#" className="project-link" aria-label="Live Demo">
-                        <ExternalLink size={20} />
-                      </a>
-                    </>
-                  )}
+                  {/* Links removed as per request */}
                 </div>
               </div>
               
